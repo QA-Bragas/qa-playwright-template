@@ -12,7 +12,7 @@ module.exports = tseslint.config(
       'playwright-report/',
       'blob-report/',
       'coverage/',
-      'eslint.config.js'
+      'eslint.config.js',
     ],
   },
 
@@ -34,7 +34,7 @@ module.exports = tseslint.config(
     rules: {
       // General Code Quality Rules
       'no-console': 'off',
-      'eqeqeq': 'error',
+      eqeqeq: 'error',
 
       // TypeScript Rules
       '@typescript-eslint/no-unused-vars': 'error',
@@ -58,5 +58,5 @@ module.exports = tseslint.config(
       'playwright/expect-expect': 'error',
       'playwright/no-conditional-in-test': 'off',
     },
-  }
+  },
 );

@@ -29,7 +29,7 @@ A ideia é manter uma arquitetura consistente, reutilizável e de fácil manuten
 └── package.json
 ```
 
-*A estrutura será expandida conforme novas necessidades surgirem.*
+_A estrutura será expandida conforme novas necessidades surgirem._
 
 ## Objetivos deste template
 
