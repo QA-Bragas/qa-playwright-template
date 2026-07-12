@@ -21,7 +21,7 @@ module.exports = tseslint.config(
   ...tseslint.configs.recommendedTypeChecked,
   {
     languageOptions: {
-      ecmaVersion: "latest",
+      ecmaVersion: 'latest',
       sourceType: 'module',
       globals: {
         ...globals.nodeBuiltin,
@@ -34,10 +34,10 @@ module.exports = tseslint.config(
     rules: {
       // General Code Quality Rules
       'no-console': 'off',
-      'eqeqeq': ['error', 'always'],
+      'eqeqeq': 'error',
 
       // TypeScript Rules
-      '@typescript-eslint/no-unused-vars': ['error', { argsIgnorePattern: '^_' }],
+      '@typescript-eslint/no-unused-vars': 'error',
       '@typescript-eslint/no-explicit-any': 'warn',
       '@typescript-eslint/no-floating-promises': 'error',
       '@typescript-eslint/await-thenable': 'error',
