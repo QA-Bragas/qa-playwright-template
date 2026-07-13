@@ -1,4 +1,4 @@
-import { Locator, Page } from '@playwright/test';
+import { expect, Locator, Page } from '@playwright/test';
 import { BasePage } from '../base/BasePage';
 
 export class InventoryPage extends BasePage {
@@ -14,10 +14,11 @@ export class InventoryPage extends BasePage {
   }
 
   /**
-   * Business query representing verification of the current catalog header title.
+   * Business-oriented assertion to verify the page has loaded successfully.
+   * Leverages Playwright's web-first assertion with built-in auto-waiting.
    */
-  async getPageTitle(): Promise<string> {
-    return (await this.productTitle.innerText()) ?? '';
+  async expectLoaded(): Promise<void> {
+    await expect(this.productTitle).toHaveText('Products');
   }
 
   /**
