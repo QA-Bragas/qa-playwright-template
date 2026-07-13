@@ -14,7 +14,7 @@ export default defineConfig({
   outputDir: 'test-results/',
   use: {
     baseURL: process.env.BASE_URL,
-    testIdAttribute: 'data-testid',
+    testIdAttribute: 'data-test',
     screenshot: 'only-on-failure',
     video: 'retain-on-failure',
     trace: process.env.CI ? 'on-first-retry' : 'retain-on-failure',
